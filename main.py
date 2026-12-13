@@ -2,7 +2,7 @@
 """Write one funny excuse for being late to /output/entry.txt."""
 from pathlib import Path
 
-LINE = "Sorry I'm late — my neighbor's toddler ransomed my keys from tomato soup for three crackers, one at a time."
+LINE = "Sorry I'm late — a toddler ransomed my keys from tomato soup for three crackers, paid one at a time."
 
 
 def main() -> None:
